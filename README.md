@@ -77,10 +77,8 @@ python3 src/checkable_delivery.py verify examples/proof-bundle.json
   recorded, verifies fine. Checking correctness is still a human (or a
   second, independent tool's) job.
 - The demo runs on Zambo's 72-hour free trial, which starts after the first successful work tool. Handover pickup is always free. In full: verify an email, receive a private access key, no card and no account, and the tools run free for 72 hours. A refused
-  call is recorded in the bundle as a refusal, never silently skipped: a
-  refusal receipt is evidence the free-tier wall worked exactly as stated.
-- The handover wrap uses the day's one free wrap-up; if it has already been
-  used on your network, the wrap is refused, the run still completes and
+  call is recorded in the bundle as a refusal, never silently skipped: a refusal receipt is evidence the trial boundary worked exactly as stated.
+- The handover wrap runs on the trial; if the trial has ended, the wrap is refused, the run still completes and
   verifies every step receipt, and the bundle says so.
 
 ## Layout
@@ -98,7 +96,7 @@ project was written on 2026-11-19, inside that window).
 
 ## Run it on the live service
 
-The demo runs on Zambo's free tier: Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. When a job outgrows the free tier, the [Day Pass](https://zambo.dev/day-pass/) is $0.99 for unlimited calls for 24 hours. Beyond that: Zambo Pass $29 for 30 days ($19 for 30 days for $ZAMBO holders), Lifetime Pass $250.
+The demo runs on Zambo's 72-hour free trial: every tool runs free for 72 hours from the first successful work tool, and pickup is always free. When a job outgrows the trial, the [Day Pass](https://zambo.dev/day-pass/) is $0.99 for 24 hours. Beyond that: Zambo Pass $29 for 30 days ($19 for 30 days for $ZAMBO holders), Lifetime Pass $250.
 
 ## Handing AI work to a client
 
