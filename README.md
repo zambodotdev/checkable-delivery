@@ -1,5 +1,7 @@
 # Checkable Delivery
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 **AI did the work. Don't trust it, check it.**
 
 Checkable Delivery runs a small client job through a live AI tool stack (the
