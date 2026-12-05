@@ -38,7 +38,7 @@ recompute is how anyone can check that claim for free, with no account.
 ## Run it
 
 Prerequisites: Python 3.10+, `pip install requests`. No API keys, no account,
-no payment: the job runs on Zambo's free tier.
+no payment: the job runs on Zambo's 72-hour free trial.
 
 ```bash
 git clone https://github.com/zambodotdev/checkable-delivery.git
@@ -76,10 +76,7 @@ python3 src/checkable_delivery.py verify examples/proof-bundle.json
   does **not** prove the result was *right*: a wrong price, honestly
   recorded, verifies fine. Checking correctness is still a human (or a
   second, independent tool's) job.
-- The demo runs on the free tier: every tool free once a day, plus 3
-  continue calls. One free wrap-up handover per day, and pickup is always
-  free. In full: every metered tool allows one successful free call per
-  network per UTC day, plus 3 shared continue calls across tools. A refused
+- The demo runs on Zambo's 72-hour free trial, which starts after the first successful work tool. Handover pickup is always free. In full: verify an email, receive a private access key, no card and no account, and the tools run free for 72 hours. A refused
   call is recorded in the bundle as a refusal, never silently skipped: a
   refusal receipt is evidence the free-tier wall worked exactly as stated.
 - The handover wrap uses the day's one free wrap-up; if it has already been
@@ -101,7 +98,7 @@ project was written on 2026-11-19, inside that window).
 
 ## Run it on the live service
 
-The demo runs on Zambo's free tier: Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. When a job outgrows the free tier, the [Day Pass](https://zambo.dev/day-pass/) is $0.99 for unlimited calls for 24 hours. Beyond that: Zambo Pass $29/mo ($19/mo for $ZAMBO holders), Lifetime Pass $250.
+The demo runs on Zambo's free tier: Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. When a job outgrows the free tier, the [Day Pass](https://zambo.dev/day-pass/) is $0.99 for unlimited calls for 24 hours. Beyond that: Zambo Pass $29 for 30 days ($19 for 30 days for $ZAMBO holders), Lifetime Pass $250.
 
 ## Handing AI work to a client
 
