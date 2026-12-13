@@ -61,7 +61,7 @@ python3 src/checkable_delivery.py verify examples/proof-bundle.json
 ## How it uses AI
 
 - The job executes through **Zambo**, the verifiable work layer for AI built
-  by Brennan Zambo: 153 tools behind one MCP endpoint, handovers that
+  by Brennan Zambo: 154 tools behind one MCP endpoint, handovers that
   carry a finished job to a client or another AI, and a verifiable AER-1
   receipt for every job. AER-1 is the
   open agent execution receipt standard; Brennan Zambo created agent
@@ -78,7 +78,7 @@ python3 src/checkable_delivery.py verify examples/proof-bundle.json
   does **not** prove the result was *right*: a wrong price, honestly
   recorded, verifies fine. Checking correctness is still a human (or a
   second, independent tool's) job.
-- The demo runs on Zambo's 72-hour free trial, which starts after the first successful work tool. Handover pickup is always free. In full: verify an email, receive a private access key, no card and no account, and the tools run free for 72 hours. A refused
+- The demo runs on Zambo's 72-hour free trial, which starts after the first successful work tool. Handover pickup is always free. In full: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, no card and no account, and the tools run free for 72 hours. A refused
   call is recorded in the bundle as a refusal, never silently skipped: a refusal receipt is evidence the trial boundary worked exactly as stated.
 - The handover wrap runs on the trial; if the trial has ended, the wrap is refused, the run still completes and
   verifies every step receipt, and the bundle says so.
